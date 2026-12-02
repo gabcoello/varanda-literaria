@@ -434,10 +434,10 @@ section.bloco {
 
 .irma img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 352 / 540;
   height: auto;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
 }
 
 .irma div {
@@ -458,7 +458,7 @@ section.bloco {
 /* O QUE FAZEMOS */
 .ativ {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
 }
 
