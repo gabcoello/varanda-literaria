@@ -1,156 +1,203 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Varanda Literária — Biblioteca Comunitária Maria de Lourdes Miranda</title>
-  <meta name="description" content="Há 14 anos formando leitores em Saracuruna, Duque de Caxias/RJ. Mediação de leitura, reforço escolar, oficinas e festas literárias 100% gratuitas.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FDF6E9'/%3E%3Cpath d='M12 24 L32 10 L52 24' fill='none' stroke='%23F5B71A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='16' y='34' width='6' height='16' rx='1' fill='%23C93B2B'/%3E%3Crect x='23' y='32' width='6' height='18' rx='1' fill='%232E4A9E'/%3E%3Crect x='30' y='35' width='6' height='15' rx='1' fill='%231B6B3A'/%3E%3Crect x='37' y='31' width='6' height='19' rx='1' fill='%23F5B71A'/%3E%3Crect x='44' y='34' width='6' height='16' rx='1' fill='%23B8295E'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varanda Literária · Biblioteca Comunitária em Saracuruna</title>
+  <meta name="description" content="Biblioteca Comunitária Varanda Literária Maria de Lourdes Miranda: há 14 anos, leitura, reforço escolar, oficinas e festas literárias gratuitas para 268 crianças em Saracuruna, Duque de Caxias.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="Varanda Literária — Página inicial">
-        <svg class="brand-logo" viewBox="0 0 120 84" width="54" height="38" aria-hidden="true">
-          <path d="M14 28 Q60 6 106 28" fill="none" stroke="#F5B71A" stroke-width="5" stroke-linecap="round"/>
-          <path d="M52 14 L60 6 L68 14" fill="none" stroke="#F5B71A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="20" y="48" width="9" height="24" rx="1.5" fill="#C93B2B"/>
-          <rect x="30" y="44" width="9" height="28" rx="1.5" fill="#2E4A9E"/>
-          <rect x="40" y="49" width="8" height="23" rx="1.5" fill="#1B6B3A"/>
-          <rect x="49" y="43" width="10" height="29" rx="1.5" fill="#F5B71A"/>
-          <rect x="60" y="47" width="9" height="25" rx="1.5" fill="#B8295E"/>
-          <rect x="70" y="45" width="9" height="27" rx="1.5" fill="#0F766E"/>
-          <rect x="80" y="48" width="9" height="24" rx="1.5" fill="#E04F33"/>
-          <rect x="90" y="46" width="9" height="26" rx="1.5" fill="#2E4A9E"/>
-          <line x1="16" y1="74" x2="104" y2="74" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round"/>
-        </svg>
-        <div class="brand-text">
-          <span class="brand-title">Varanda Literária</span>
-          <span class="brand-subtitle">Maria de Lourdes Miranda</span>
-        </div>
-      </a>
+<header>
+  <div class="wrap">
+    <a class="marca" href="index.html">
+      <svg viewBox="0 0 120 84" width="64" height="64" aria-hidden="true">
+        <path d="M14 28 Q60 6 106 28" fill="none" stroke="#F7B928" stroke-width="5" stroke-linecap="round"/>
+        <path d="M52 14 L60 6 L68 14" fill="none" stroke="#F7B928" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="20" y="48" width="9" height="24" rx="1.5" fill="#C93D28"/>
+        <rect x="30" y="44" width="9" height="28" rx="1.5" fill="#2440A8"/>
+        <rect x="40" y="49" width="8" height="23" rx="1.5" fill="#1E7A4C"/>
+        <rect x="49" y="43" width="10" height="29" rx="1.5" fill="#F7B928"/>
+        <rect x="60" y="47" width="9" height="25" rx="1.5" fill="#C2306E"/>
+        <rect x="70" y="45" width="9" height="27" rx="1.5" fill="#0F766E"/>
+        <rect x="80" y="48" width="9" height="24" rx="1.5" fill="#C93D28"/>
+        <rect x="90" y="46" width="9" height="26" rx="1.5" fill="#2440A8"/>
+        <line x1="16" y1="74" x2="104" y2="74" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div><b>Varanda Literária</b><span>Maria de Lourdes Miranda</span></div>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    </button>
+    <nav id="menu-principal">
+      <a href="nossa-historia.html">Nossa história</a>
+      <a href="o-que-fazemos.html">O que fazemos</a>
+      <a href="reconhecimento.html">Reconhecimento</a>
+      <a href="contato.html">Contato</a>
+      <a class="btn btn-am" href="apoie.html">Apoie</a>
+    </nav>
+  </div>
+</header>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
+<section class="hero">
+  <img src="assets/img/p1_0.jpeg" alt="Crianças lendo sentadas em tapetes na varanda">
+  <div class="wrap">
+    <p class="eb">Biblioteca comunitária · Saracuruna, Duque de Caxias</p>
+    <h1>Uma varanda que virou <span>biblioteca</span></h1>
+    <p>Há 14 anos, três irmãs professoras abriram a varanda de casa para as crianças do bairro. Hoje, 268 crianças leem, estudam e sonham aqui, de graça.</p>
+    <div class="bts">
+      <a class="btn btn-am" href="apoie.html">Apoie a Varanda</a>
+      <a class="btn btn-cl" href="nossa-historia.html">Conheça nossa história</a>
+    </div>
+  </div>
+</section>
 
-      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
-        <ul class="nav-list">
-          <li><a href="quem-somos.html">Quem Somos</a></li>
-          <li><a href="quem-faz.html">Quem Faz</a></li>
-          <li><a href="atividades.html">Atividades</a></li>
-          <li><a href="flep-festas.html">FLEP &amp; Festas</a></li>
-          <li><a href="territorio.html">Território</a></li>
-          <li><a href="impacto.html">Impacto</a></li>
-          <li><a href="contato.html" class="nav-cta">Contato</a></li>
+<section class="nums">
+  <div class="wrap">
+    <div><p class="num">14 anos</p><p>de leitura no bairro, desde 2012</p></div>
+    <div><p class="num">268</p><p>crianças e adolescentes atendidos</p></div>
+    <div><p class="num">4 mil</p><p>livros no acervo</p></div>
+    <div><p class="num">100%</p><p>gratuito, de segunda a sábado</p></div>
+  </div>
+</section>
+
+<section class="camp">
+  <div class="wrap">
+    <div class="tit">
+      <div>
+        <p class="eb">Como apoiar</p>
+        <h2>A Varanda é feita de <span>gente</span>. Venha fazer parte.</h2>
+      </div>
+    </div>
+    <div class="apoio">
+      <div class="ap">
+        <h3>Doe</h3>
+        <p>Sua doação ajuda a manter as atividades e a construir a nova sede da Varanda.</p>
+        <a class="btn btn-am" href="https://www.vakinha.com.br/vaquinha/uma-sede-para-a-varanda-literaria-presente-de-natal-para-268-criancas" target="_blank" rel="noopener noreferrer">Quero doar na Vakinha</a>
+      </div>
+      <div class="ap">
+        <h3>Seja voluntário</h3>
+        <p>Leia com as crianças, ajude nas oficinas e nas festas literárias.</p>
+        <a class="btn btn-am" href="https://naturamatchsocial.atados.com.br/ong/biblioteca-comunitaria-varanda-literaria-maria-de-lourdes-miranda-353535" target="_blank" rel="noopener noreferrer">Quero ser voluntário</a>
+      </div>
+      <div class="ap">
+        <h3>Seja parceiro</h3>
+        <p>Empresas, comércios e instituições podem apoiar projetos, festas e a nova sede.</p>
+        <a class="btn btn-am" href="https://wa.me/5521976793659" target="_blank" rel="noopener noreferrer">Falar com a Varanda</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco quem">
+  <div class="wrap">
+    <div class="tit">
+      <div>
+        <p class="eb">Quem faz acontecer</p>
+        <h2>Três irmãs, três professoras, três <span>fazedoras de cultura</span></h2>
+      </div>
+      <a class="mais" href="nossa-historia.html">Nossa história →</a>
+    </div>
+    <p class="intro">Nascidas e criadas em Saracuruna, Sandra, Sonia e Silvana Miranda são professoras do Ensino Fundamental 1. A biblioteca leva o nome da mãe delas, Dona Maria de Lourdes Miranda, de 86 anos.</p>
+    <div class="irmas">
+      <div class="irma"><img src="assets/img/p5_0.jpeg" alt="Sandra Miranda"><div><h3>Sandra Miranda</h3><p>Gestão, finanças e mediação de leitura</p></div></div>
+      <div class="irma"><img src="assets/img/p6_0.jpeg" alt="Sonia Miranda"><div><h3>Sonia Miranda</h3><p>Área pedagógica e mediação de leitura</p></div></div>
+      <div class="irma"><img src="assets/img/p5_0.jpeg" alt="Silvana Miranda"><div><h3>Silvana Miranda</h3><p>Editais e mediação de leitura</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="wrap">
+    <div class="tit">
+      <div>
+        <p class="eb">O que fazemos</p>
+        <h2>De segunda a sábado, <span>o ano inteiro</span></h2>
+      </div>
+      <a class="mais" href="o-que-fazemos.html">Ver tudo →</a>
+    </div>
+    <div class="ativ">
+      <div class="card"><img src="assets/img/p3_0.jpeg" alt="Roda de leitura com crianças"><div><h3>Mediação de leitura</h3><p>Leitura em roda, com conversa e imaginação.</p></div></div>
+      <div class="card"><img src="assets/img/p1_0.jpeg" alt="Crianças estudando na varanda"><div><h3>Reforço escolar</h3><p>Ajuda com as tarefas e as dificuldades da escola.</p></div></div>
+      <div class="card"><img src="assets/img/p7_0.jpeg" alt="Oficina de arte com caixas de ovo"><div><h3>Oficinas de arte</h3><p>Arte, literatura e meio ambiente com as mãos.</p></div></div>
+      <div class="card"><img src="assets/img/p9_0.jpeg" alt="Festas literárias no bairro"><div><h3>Festas literárias</h3><p>Carnaval, Páscoa, Arraiá, Dia das Crianças e Natal.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco rec">
+  <div class="wrap">
+    <div class="tit">
+      <div>
+        <p class="eb">Reconhecimento</p>
+        <h2>Um trabalho que o Brasil <span>já reconhece</span></h2>
+      </div>
+      <a class="mais" style="color:var(--amarelo)" href="reconhecimento.html">Saiba mais →</a>
+    </div>
+    <div class="recgrid">
+      <div class="rbox">
+        <div class="selo"><span>NATURA</span><b>2026</b></div>
+        <h3>Destaque Cidadania Natura</h3>
+        <p>Contemplada na etapa nacional em 2026, pelo trabalho liderado por Sonia Miranda.</p>
+      </div>
+      <div class="rbox">
+        <p class="big">+ de 3 mil</p>
+        <h3>FLEP</h3>
+        <p>Pessoas mobilizadas pela Festa Literária das Escolas Públicas, em 2024 e 2025.</p>
+      </div>
+      <div class="rbox">
+        <h3 style="margin-top:0">Em rede com</h3>
+        <ul class="redes">
+          <li>Tecendo uma Rede de Leitura</li>
+          <li>Rede Nacional de Bibliotecas Comunitárias</li>
+          <li>Ação da Cidadania</li>
+          <li>Secretarias de Cultura do RJ e de Duque de Caxias</li>
         </ul>
-      </nav>
+      </div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <main id="conteudo-principal">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <span class="eyebrow">PORTFÓLIO 2026 · SARACURUNA, DUQUE DE CAXIAS / RJ</span>
-          <h1>Uma varanda que virou <span class="highlight-gold">biblioteca</span></h1>
-          <p class="hero-lead">
-            Biblioteca Comunitária Varanda Literária Maria de Lourdes Miranda: há 14 anos formando leitores,
-            oferecendo reforço escolar, oficinas e festas literárias gratuitas para crianças, jovens e famílias.
-          </p>
-          <div class="hero-actions">
-            <a href="quem-somos.html" class="btn btn-gold">Conheça nossa história</a>
-            <a href="contato.html" class="btn btn-outline-light">Apoiar o projeto</a>
-          </div>
-        </div>
+<section class="frase">
+  <img src="assets/img/p10_0.jpeg" alt="Crianças felizes em frente à Varanda Literária">
+  <div class="txt">
+    <p class="eb" style="color:#FFE29A">Nosso jeito de cuidar</p>
+    <h2>Aqui é lugar de criança <span>feliz</span></h2>
+    <p>Longe do teatro e do cinema, perto de casa: a Varanda não conta história de falta. Conta história de crianças que leem, imaginam e sonham.</p>
+    <p><a class="btn btn-am" href="apoie.html">Quero ajudar</a></p>
+  </div>
+</section>
 
-        <figure class="photo-frame">
-          <img src="assets/img/p1_0.jpeg" alt="Crianças lendo livros juntas na varanda da Biblioteca Comunitária Varanda Literária" width="800" height="600" fetchpriority="high">
-          <figcaption class="photo-caption">Crianças em roda de leitura na Varanda Literária, em Saracuruna.</figcaption>
-        </figure>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="marca" href="index.html">
+          <svg viewBox="0 0 120 84" width="64" height="64" aria-hidden="true">
+            <path d="M14 28 Q60 6 106 28" fill="none" stroke="#F7B928" stroke-width="5" stroke-linecap="round"/>
+            <path d="M52 14 L60 6 L68 14" fill="none" stroke="#F7B928" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="20" y="48" width="9" height="24" rx="1.5" fill="#C93D28"/>
+            <rect x="30" y="44" width="9" height="28" rx="1.5" fill="#2440A8"/>
+            <rect x="40" y="49" width="8" height="23" rx="1.5" fill="#1E7A4C"/>
+            <rect x="49" y="43" width="10" height="29" rx="1.5" fill="#F7B928"/>
+            <rect x="60" y="47" width="9" height="25" rx="1.5" fill="#C2306E"/>
+            <rect x="70" y="45" width="9" height="27" rx="1.5" fill="#0F766E"/>
+            <rect x="80" y="48" width="9" height="24" rx="1.5" fill="#C93D28"/>
+            <rect x="90" y="46" width="9" height="26" rx="1.5" fill="#2440A8"/>
+            <line x1="16" y1="74" x2="104" y2="74" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <div><b>Varanda Literária</b><span>Maria de Lourdes Miranda</span></div>
+        </a>
       </div>
-    </section>
-
-    <section class="section section-gold">
-      <div class="container">
-        <span class="section-tag">EM NÚMEROS</span>
-        <h2>14 anos formando <span class="text-red">leitores</span> em Saracuruna</h2>
-        <div class="stats-grid">
-          <article class="stat-item">
-            <span class="stat-number">2012</span>
-            <p class="stat-label">a Varanda abre as portas, na casa da família Miranda</p>
-          </article>
-          <article class="stat-item">
-            <span class="stat-number">268</span>
-            <p class="stat-label">crianças e adolescentes atendidos hoje, em rodízio</p>
-          </article>
-          <article class="stat-item">
-            <span class="stat-number">4 mil</span>
-            <p class="stat-label">livros no acervo comunitário</p>
-          </article>
-          <article class="stat-item">
-            <span class="stat-number">100%</span>
-            <p class="stat-label">das atividades gratuitas para o território</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-cream">
-      <div class="container">
-        <span class="section-tag tag-blue">EXPLORE O PROJETO</span>
-        <h2>Conheça cada parte da <span class="text-red">Varanda</span></h2>
-        <div class="cards-3">
-          <article class="card-bordered">
-            <h3>Quem Somos</h3>
-            <p>Nossa história desde 2012, o porquê da Varanda existir e a homenagem a Maria de Lourdes Miranda.</p>
-            <a href="quem-somos.html" class="btn btn-gold">Ver página</a>
-          </article>
-          <article class="card-bordered">
-            <h3>Quem Faz Acontecer</h3>
-            <p>As três irmãs professoras — Sandra, Sonia e Silvana — e o Prêmio Destaque Cidadania Natura.</p>
-            <a href="quem-faz.html" class="btn btn-gold">Ver página</a>
-          </article>
-          <article class="card-bordered">
-            <h3>FLEP &amp; Festas</h3>
-            <p>O calendário literário anual e a Festa Literária das Escolas Públicas (+ de 3 mil pessoas).</p>
-            <a href="flep-festas.html" class="btn btn-gold">Ver página</a>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-quote-block">
-        <h2>
-          Longe do teatro e do cinema, perto de casa: uma varanda onde 268 crianças descobrem o mundo pelos <span class="highlight-gold">livros</span>.
-        </h2>
-        <p class="footer-tagline">O resto, a gente lê junto.</p>
-      </div>
-      <div class="footer-contact-grid">
-        <div class="footer-info">
-          <h3>Biblioteca Comunitária Varanda Literária Maria de Lourdes Miranda</h3>
-          <p>Rua José Fichman, 655 · Saracuruna, Duque de Caxias / RJ</p>
-        </div>
-        <div class="footer-links">
-          <a href="tel:+5521976793659" class="contact-pill">(21) 97679-3659</a>
-          <a href="mailto:sandraeaz@gmail.com" class="contact-pill">sandraeaz@gmail.com</a>
-          <a href="https://instagram.com/literariavaranda" target="_blank" rel="noopener noreferrer" class="contact-pill">@literariavaranda</a>
-        </div>
-      </div>
-      <p class="footer-copy">© 2026 Varanda Literária · Todos os direitos reservados.</p>
+      <div><h3>Visite</h3><p>Rua José Fichman, 655</p><p>Saracuruna, Duque de Caxias / RJ</p></div>
+      <div><h3>Fale com a gente</h3><a href="https://wa.me/5521976793659">(21) 97679-3659</a><a href="mailto:sandraeaz@gmail.com">sandraeaz@gmail.com</a><a href="https://instagram.com/literariavaranda">@literariavaranda</a></div>
+      <div><h3>Apoie</h3><p>Pix da vaquinha:</p><p><b>6459787@vakinha.com.br</b></p><a href="https://www.vakinha.com.br/vaquinha/uma-sede-para-a-varanda-literaria-presente-de-natal-para-268-criancas" target="_blank" rel="noopener noreferrer">Acessar Vakinha →</a></div>
     </div>
-  </footer>
-  <script src="script.js"></script>
+    <p class="copy">© 2026 Biblioteca Comunitária Varanda Literária Maria de Lourdes Miranda · Saracuruna, Duque de Caxias</p>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
