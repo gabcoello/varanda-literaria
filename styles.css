@@ -149,12 +149,14 @@ header .wrap {
   flex-shrink: 0;
 }
 
-.marca svg {
-  width: 56px;
-  height: 56px;
+.marca svg,
+.marca img {
+  width: 62px;
+  height: 62px;
   border-radius: 14px;
-  background: var(--creme);
-  padding: 5px;
+  background: #fff;
+  padding: 3px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
