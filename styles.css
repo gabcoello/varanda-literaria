@@ -167,6 +167,10 @@ nav a.btn {
   font-size: 15px;
 }
 
+nav a.btn.is-active {
+  color: var(--tinta);
+}
+
 .nav-toggle {
   display: none;
   flex-direction: column;
